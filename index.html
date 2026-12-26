@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akshat Mehta — Software Engineer</title>
+<meta name="description" content="Akshat Mehta’s software engineering portfolio. Explore full-stack applications, computer vision projects and machine learning experiments.">
+<link rel="icon" href="mark.svg">
+<meta name="theme-color" content="#06080c"><link rel="preload" as="font" href="files/manrope-latin-wght-normal.woff2" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="studies.css">
+<script defer src="profile.js"></script>
+<script defer src="app.js"></script>
+<script defer src="studies.js"></script>
+</head>
+<body>
+<svg hidden xmlns="http://www.w3.org/2000/svg">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.2-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.3 2.8.2 3.1.8.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"/></symbol>
+<symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M5 9v10h3V9zm1.5-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6M10 9v10h3v-5c0-3 4-3 4 0v5h3v-6c0-5-5-5-7-2.7V9z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+</svg>
+<a class="skip" href="#work">Skip to projects</a>
+<main>
+<section id="home">
+<canvas id="sky" aria-hidden="true"></canvas>
+<header class="wrap">
+<a href="#home" aria-label="Akshat Mehta home"><img src="mark.svg" width="62" height="34" alt=""></a>
+<nav id="nav"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="resume" href="Akshat_Mehta_s.pdf" target="_blank" rel="noopener">Résumé <svg><use href="#external"/></svg></a>
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+</header>
+<div class="wrap hero">
+<div class="intro">
+<div class="role"><i aria-hidden="true"></i>Software Engineer</div>
+<h1>Akshat<br>Mehta<span>.</span></h1>
+<p>I build backend systems and machine learning tools for everything from football scouting to lunar exploration.</p>
+<div class="actions"><a class="btn" href="#work">View work <svg class="down"><use href="#arrow"/></svg></a>
+<a href="https://github.com/amastronaut5" aria-label="GitHub"><svg><use href="#github"/></svg></a>
+<a href="https://www.linkedin.com/in/amehtakshat/" aria-label="LinkedIn"><svg><use href="#in"/></svg></a>
+<a href="mailto:amehtakshat@gmail.com" aria-label="Email Akshat"><svg><use href="#mail"/></svg></a></div>
+</div>
+<div class="scene">
+<div class="halo"></div>
+<svg class="orbit rear" viewBox="0 0 1000 1000" aria-hidden="true">
+<ellipse cx="500" cy="500" rx="699" ry="174"/><ellipse class="dash" cx="500" cy="500" rx="747" ry="201"/>
+</svg>
+<canvas id="moon" width="1100" height="1100" tabindex="0" role="slider" aria-label="Rotate Moon" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0"></canvas>
+<svg class="orbit front" viewBox="0 0 1000 1000" aria-hidden="true">
+<path id="arc" d="M-199 500a699 174 0 0 0 1398 0"/>
+<path class="dash" d="M-247 500a747 201 0 0 0 1494 0"/>
+<g id="probe"><circle r="48" fill="url(#light)" stroke="none"/><circle r="15" fill="#ff682b" stroke="none"/><circle r="6" fill="#ffe6c7" stroke="none"/></g>
+<defs><radialGradient id="light"><stop stop-color="#ff5b0a"/><stop offset="1" stop-color="#ff5000" stop-opacity="0"/></radialGradient></defs>
+</svg>
+<div class="controls">
+<button id="play" aria-label="Pause rotation"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+<span>Drag to rotate</span></div>
+</div>
+</div>
+<div class="wrap footline">
+<div class="status"><i></i>Open to work</div>
+<div class="time"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>Amritsar, India <time></time></div>
+</div>
+</section>
+<section id="work" class="wrap section">
+<div class="heading"><h2>Selected work</h2><button id="browse">All projects <svg class="down"><use href="#arrow"/></svg></button></div>
+<div class="jump" role="navigation" aria-label="Featured projects"><a href="#lunar">Lunar Outpost</a><a href="#touchline">Touchline</a><a href="#noise">From Noise</a><a href="#kaali">KAALI</a><a href="#voyager">Image Voyager</a><a href="#freeflow">FreeFlow</a><a href="#captionai">CaptionAI</a></div>
+<article id="lunar" class="feature">
+<div class="visual terrain"><canvas id="land" width="1200" height="780" role="img" aria-label="Elevation map marking the habitat and ice mining sites on the optimizer grid"></canvas></div>
+<div class="text"><div class="stack">Python / NumPy / A*</div><h3>Lunar Outpost<br>Optimizer</h3>
+<p>Where should a lunar crew live if the best sunlight and the most ice are in different places?</p>
+<p>I ranked pairs of sites and used A* to find a power cable route across the terrain. The route between the two sites spans 126 grid cells.</p>
+<div class="links"><button data-project="lunar_outpost_optimizer">View study <svg><use href="#arrow"/></svg></button><a href="https://github.com/amastronaut5/lunar_outpost_optimizer">Source <svg><use href="#external"/></svg></a></div></div>
+</article>
+<article id="touchline" class="feature">
+<div class="visual pitch"><img src="files/valuation-desk.png" loading="lazy" alt="Touchline player valuation dashboard for Harry Kane" width="1440" height="900"></div>
+<div class="text"><div class="stack">FastAPI / scikit-learn / Docker</div><h3>Touchline</h3>
+<p>A scouting desk for the 2017 Premier League. Change a player’s profile and see how the estimated market value shifts, which features matter and how uncertain the model is.</p>
+<div class="links"><button data-project="EPL-Player">View study <svg><use href="#arrow"/></svg></button><a href="https://touchline-vp00.onrender.com/">Live demo <svg><use href="#external"/></svg></a><a href="https://github.com/amastronaut5/EPL-Player">Source <svg><use href="#external"/></svg></a></div></div>
+</article>
+<article id="noise" class="feature">
+<div class="visual digits"><div id="sequence" role="img" aria-label="Eight generated digits at the selected stage"></div><label for="step">Noise <input type="range" min="0" max="6" value="5" id="step" name="step" aria-label="Denoising stage"> Digits</label><img hidden src="files/generated-samples.png" alt="Sixteen digits sampled from my trained diffusion model" loading="lazy" width="512" height="512"></div>
+<div class="text"><div class="stack">PyTorch / DeepInv / MNIST</div><h3>From Noise</h3>
+<p>I trained a diffusion model on 60,000 handwritten digits. Starting with random noise, it draws a digit over 1,000 steps. Move the slider to explore seven saved stages from the 35th training epoch.</p>
+<div class="links"><button data-project="ddpm">View study <svg><use href="#arrow"/></svg></button><a href="https://huggingface.co/spaces/astroavenger007/ddpm-mnist">Live demo <svg><use href="#external"/></svg></a><a href="https://github.com/amastronaut5/ddpm">Source <svg><use href="#external"/></svg></a></div></div>
+</article>
+<article id="kaali" class="feature">
+<div class="visual lab hash-lab">
+<div class="lab-head">HashShield <output id="distance" aria-live="polite"></output></div>
+<div class="compare">
+<figure><canvas id="original" width="320" height="320" role="img" aria-label="Original moon"></canvas><figcaption>Original</figcaption></figure>
+<figure><canvas id="variant" width="320" height="320" role="img" aria-label="Transformed moon"></canvas><figcaption id="variant-label">Mirrored</figcaption></figure>
+</div>
+<div class="choices" role="group" aria-label="Change the second image">
+<button data-variation="Darker">Darken</button><button data-variation="Mirrored" aria-pressed="true">Mirror</button><button data-variation="Cropped">Crop</button><button data-variation="Original">Reset</button>
+</div>
+</div>
+<div class="text"><div class="stack">React / Node.js / Python</div><h3>KAALI</h3>
+<p>KAALI brings route planning, SOS alerts and image analysis into a women’s safety app. Its HashShield module helps find copies of a picture even after the file has changed.</p>
+<p>Try darkening or mirroring the Moon. Watch how many of the 64 bits in its visual fingerprint change.</p>
+<div class="links"><button data-project="KAALI">View study <svg><use href="#arrow"/></svg></button><a href="https://github.com/amastronaut5/KAALI">Source <svg><use href="#external"/></svg></a></div></div>
+</article>
+<article id="voyager" class="feature">
+<div class="visual lab editor">
+<div class="lab-head">Preview <div class="tools"><button id="undo" disabled>Undo</button><button id="redo" disabled>Redo</button><button id="reset-image">Reset</button></div></div>
+<div class="viewport"><img src="files/voyager.jpg" alt="Preview of the current edits" width="2255" height="1080" loading="lazy"></div>
+<div class="edits"><label>Brightness<input type="range" name="brightness" min="30" max="170" value="100"><output>100%</output></label>
+<label>Saturation<input type="range" name="saturate" min="0" max="200" value="100"><output>100%</output></label></div>
+<div class="tools"><button id="flip">Flip</button><button id="gray">Grayscale</button><button id="upload">Open image</button><input hidden id="photo" type="file" accept="image/png,image/jpeg,image/webp"></div>
+<div id="edit-alert" role="status"></div>
+</div>
+<div class="text"><div class="stack">C++ / Qt / OpenCV / CMake</div><h3>Image Voyager</h3>
+<p>A desktop photo editor with a history stack. You can try a new look, undo it and return to any earlier edit without reopening the file.</p>
+<p>Test a few controls in this browser version. Your image stays on your device.</p>
+<div class="links"><button data-project="ImageVoyager2.0">View study <svg><use href="#arrow"/></svg></button><a href="https://github.com/amastronaut5/ImageVoyager2.0">Source <svg><use href="#external"/></svg></a></div></div>
+</article>
+<article id="freeflow" class="feature">
+<div class="visual lab traffic">
+<div class="lab-head">Simulated frame <output id="owner" aria-live="polite"></output></div>
+<svg id="street" viewBox="0 0 720 390" role="img" aria-label="Three vehicles with a movable detection box and highlighted best match">
+<defs>
+<linearGradient id="metal"><stop stop-color="#000" stop-opacity=".35"/><stop offset=".16" stop-color="#fff" stop-opacity=".1"/><stop offset=".7" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".4"/></linearGradient>
+<pattern id="asphalt" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M1 1h2m6 9h1M14 4h1" stroke="#45494e"/></pattern>
+<g id="car">
+<rect x="-42" y="-79" width="94" height="183" rx="26" fill="#101316"/>
+<rect x="-46" y="-90" width="92" height="180" rx="24" fill="currentColor"/>
+<rect x="-46" y="-90" width="92" height="180" rx="24" fill="url(#metal)"/>
+<path fill="#101b28" d="M-39-49Q0-62 39-49L34-17Q0-25-34-17ZM-39 67Q0 76 39 67L33 44H-33ZM-41-39L-35-12V40L-41 62ZM41-39L35-12V40L41 62Z"/>
+<path d="M-36-77l13-8M36-77l-13-8" stroke="#fff7c7" stroke-width="6"/><path d="M-36 78l16 6M36 78l-16 6" stroke="#ff4935" stroke-width="7"/>
+<path d="M-52-29h10M52-29H42" stroke="currentColor" stroke-width="7"/>
+</g>
+</defs>
+<rect width="720" height="390" fill="#33373d"/><rect width="720" height="390" fill="url(#asphalt)"/>
+<path d="M38 0v390M682 0v390" stroke="#f6c55b" stroke-width="5"/>
+<path d="M254 0v390M466 0v390" stroke="#fff9" stroke-width="5" stroke-dasharray="56 42"/>
+<use href="#car" x="148" y="239" color="#a9bdc8"/><use href="#car" x="360" y="182" color="#ec601f"/><use href="#car" x="572" y="262" color="#4c83a5"/>
+<g id="boxes"></g>
+<rect id="detection" y="100" width="120" height="82" stroke="#ffbc65" fill="#ff93292b" stroke-width="4"/>
+</svg>
+<label for="position">Detection position</label><input type="range" id="position" name="position" min="60" max="660" value="389">
+</div>
+<div class="text"><div class="stack">TypeScript / Roboflow / MongoDB</div><h3>FreeFlow</h3>
+<p>Two models can spot a vehicle and a potential traffic violation independently. Which vehicle should a reviewer look at?</p>
+<p>Move the orange box across this sample frame. FreeFlow’s matching rule selects the vehicle with the largest overlapping area.</p>
+<div class="links"><button data-project="FreeFlow">View study <svg><use href="#arrow"/></svg></button><a href="https://github.com/amastronaut5/FreeFlow">Source <svg><use href="#external"/></svg></a></div></div>
+</article>
+<article id="captionai" class="feature">
+<div class="visual lab caption">
+<div class="lab-head">Caption evaluation <button id="reference">Use reference</button></div>
+<img src="files/alpine.svg" alt="A red cable car above a forest" width="720" height="265">
+<p>Reference <b>A red cable car above a forest</b></p>
+<label for="candidate">Your caption</label>
+<input id="candidate" name="candidate" value="A red cable car over a forest" autocomplete="off" maxlength="160" placeholder="Describe this scene…">
+<div id="scores" aria-live="polite"><div>BLEU-1 <output></output><meter min="0" max="1" aria-label="BLEU-1"></meter></div><div>BLEU-4 <output></output><meter min="0" max="1" aria-label="BLEU-4"></meter></div></div>
+</div>
+<div class="text"><div class="stack">TensorFlow / InceptionV3 / LSTM</div><h3>CaptionAI</h3>
+<p>I trained a model on Flickr8k to describe a photo one word at a time. How much should a single synonym change the score?</p>
+<p>Edit the example caption to compare word and phrase overlap. This demo runs the evaluation step with one reference sentence.</p>
+<div class="links"><button data-project="CaptionAI">View study <svg><use href="#arrow"/></svg></button><a href="https://github.com/amastronaut5/CaptionAI">Source <svg><use href="#external"/></svg></a></div></div>
+</article>
+
+<details id="archive"><summary>Project archive <small>43 repositories</small></summary>
+<div class="filters"><input name="q" type="search" autocomplete="off" aria-label="Search repositories" placeholder="Search projects or tools…"><select name="category" aria-label="Filter by category"><option value="">All categories</option></select></div>
+<div id="list"></div></details>
+</section>
+<section id="about" class="wrap section"><h2>About me</h2><div class="columns"><div><p id="bio"></p><p>I took first place at the GNDU × ISRO National Space Day Hackathon. The Moon on this page is my nod to that project. I built the globe using terrain and color data from <a href="https://svs.gsfc.nasa.gov/4720/">NASA’s Scientific Visualization Studio</a>.</p></div><div id="stack"></div></div></section>
+<section id="contact" class="wrap section"><h2>Let’s talk</h2><a class="email" href="mailto:amehtakshat@gmail.com">amehtakshat@gmail.com <svg><use href="#external"/></svg></a>
+<div class="links"><a href="https://github.com/amastronaut5">GitHub <svg><use href="#external"/></svg></a><a href="https://www.linkedin.com/in/amehtakshat/">LinkedIn <svg><use href="#external"/></svg></a><a href="Akshat_Mehta_s.pdf">Résumé <svg><use href="#external"/></svg></a></div></section>
+</main>
+<footer class="wrap">© Akshat Mehta <a href="#home">Back to top ↑</a></footer>
+<dialog aria-labelledby="title"><button id="close" aria-label="Close project">×</button><h2 id="title"></h2><div id="preview"></div><div id="story"></div><a class="btn" id="source">View on GitHub <svg><use href="#external"/></svg></a></dialog>
+<script src="files/surface.js"></script>
+<script src="moon.js"></script>
+</body></html>
+

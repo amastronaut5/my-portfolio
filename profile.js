@@ -1,0 +1,48 @@
+const bio = "I’m Akshat, a Computer Science and Engineering student at Guru Nanak Dev University in Amritsar. During my data science internship at Sabudh Foundation, I compared six regression models and deployed the best performer with FastAPI. I’m looking for software engineering internships and entry-level roles."
+const skills = {
+  Languages: "Python, C++, SQL, TypeScript",
+  "Web & backend": "FastAPI, Flask, React, Docker, Gradio",
+  "AI & computer vision": "PyTorch, TensorFlow, scikit-learn, OpenCV"
+}
+// Repository name, category, description, optional featured project details
+const projects = [
+["EPL-Player","AI / ML","A scouting dashboard that estimates Premier League player values and explains each prediction.","Touchline","Python · FastAPI · scikit-learn","The dataset covers 461 players from 20 clubs in July 2017. I used a support vector regression model and served it through FastAPI. On held-out players, the mean absolute error was £2.46 million.\n\nThe dashboard shows a prediction interval alongside each estimate. Scouts can inspect the features that influenced the estimate and compare similar players on a shortlist saved in the browser."],
+["ddpm","AI / ML","A diffusion model that turns random noise into handwritten digits, one step at a time.","From Noise","PyTorch · DeepInv · MNIST","I reproduced the DDPM training and sampling process on 60,000 MNIST images. A DiffUNet learns to predict the noise added to a digit. The sampler then works backwards over 1,000 steps. The saved samples show both recognizable digits and the model’s tendency to repeat shapes."],
+["FreeFlow","AI / ML","A computer vision pipeline that flags traffic violations in photos and video for review.","FreeFlow","TypeScript · Roboflow","FreeFlow combines cloud inference with local processing. The pipeline identifies vehicles and road users, classifies potential violations and organizes the evidence for review. The repository includes the client, server and architecture notes for the GridLock 2.0 submission."],
+["AstroPulse","Web","FastAPI service for space weather forecasts, alerts and chat."],
+["CaptionAI","AI / ML","Image captioning with TensorFlow, Keras and Flickr8k."],
+["ImageVoyager2.0","Desktop","C++ desktop image editor using Qt and OpenCV for cropping, resizing and blur."],
+["THE_OCTANAUTS","Web","TypeScript platform for exploring ocean, fisheries and molecular biodiversity data."],
+["lunar_outpost_optimizer","AI / ML","Python tool for comparing lunar sites using terrain, water ice, sunlight and signal data."],
+["HACKERWRATH2.0","AI / ML","Memory Visualizer groups photos by date and person in a 3D view."],
+["ComputerSystem","Web","Interactive guide to computer systems, from atoms to API calls."],
+["Snip.PDF","Desktop","PyQt screenshot tool that combines captured regions into a PDF."],
+["Chromatica","Web","Color palette extractor that identifies hex codes in uploaded files."],
+["BLOGS_WEBSITE","Web","Flask publishing app with user accounts, SQLAlchemy and a rich text editor."],
+["KAALI","Web","Safety toolkit with emergency SOS and deepfake analysis modules."],
+["ImageVoyager","Desktop","Original Qt and OpenCV image editor with live controls and undo history."],
+["GAMESPACE","Desktop","Python launcher with a collection of built-in games."],
+["SNAKE_GAME","Desktop","Python implementation of the classic Snake game."],
+["RainAlertApp","Tools","Python script that sends an SMS when rain is forecast."],
+["SIH_2025","Web","React and TypeScript interface for marine biodiversity analysis."],
+["CensorshipCrew","Web","TypeScript arcade game for the Keep It Alive hackathon challenge."],
+["node2.0","Web","Aunty Network, a React and TypeScript project."],
+["testing-cosmohacks","Experiments","AstroPulse prototype with a solar analysis agent and NASA data tools."],
+["TEST","Experiments","Flask registration and login API with SQLAlchemy and Swagger."],
+["testing","Experiments","React routing experiment with sign-up and login screens."],
+["TensorTonic-Solutions","Exercises","Python solutions for ReLU and sigmoid activation functions."],
+["100DaysOfCode","Exercises","Python course projects including a watermarking tool and disappearing text editor."],
+["Amazon_Price_Tracker","Archive","Amazon price history project. Only IDE settings are present."],
+["AstroPulse-DEMO","Archive","AstroPulse demo repository with a nested project reference."],
+["akshat-mehta-resume","Archive","Résumé PDF and professional links."],
+["amastronaut5.github.io","Archive","GitHub Pages domain configuration."],
+["test-007","Archive","Mathematics for machine learning reference files."],
+["skills-introduction-to-github","Exercises","GitHub Skills introduction exercise."],
+["fantastic-goggles","Exercises","Practice repository for the Introduction to GitHub course."],
+["glowing-fiesta","Exercises","Completed introductory GitHub profile exercise."],
+["opencv","Forks","Fork of the OpenCV computer vision library."],
+["testcase1","Forks","Fork of a Flickr30k image caption generator."],
+["first-contributions","Forks","Fork of a beginner guide to open-source contributions."],
+["introduction-to-github","Forks","Fork of the GitHub introductory course."],
+...["MemViz","multi-AI","Portfolio","star_detector","WebWizards"].map(name=>[name,"Archive","Empty repository."])
+]
